@@ -9,3 +9,7 @@ The oven is the command, which creates a Pastry.
 # Shop
 
 The shop serves pastries.
+
+# Baker
+
+A class used to write the Pastry JSON file in the Oven command.
