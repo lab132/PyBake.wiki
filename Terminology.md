@@ -1,19 +1,28 @@
-# Pastry
+# Objects
+## Pastry
 
 A _pastry_ is what comes out of the Oven. This is basically a package, the main components in our little tool.
 
-# Oven
+## Menu
+
+a JSON encoded file containing infos about the location of locally stored pastries.
+
+# Commands
+
+## Oven
 
 The oven is the command, which creates a Pastry.
 
-# Shop
+## Shop
 
 The shop serves pastries.
 
-# Baker
-
-A class used to write the Pastry JSON file in the Oven command.
-
-# Basket
+## Basket
 
 The command to retrieve pastries from the shop.
+
+# Misc
+
+## Baker
+
+A class used to write the Pastry JSON file in the Oven command.
