@@ -14,6 +14,6 @@ The shop serves pastries.
 
 A class used to write the Pastry JSON file in the Oven command.
 
-# Customer
+# Basket
 
 The command to retrieve pastries from the shop.
