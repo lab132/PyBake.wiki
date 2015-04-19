@@ -7,6 +7,10 @@ A _pastry_ is what comes out of the Oven. This is basically a package, the main 
 
 a JSON encoded file containing infos about the location of locally stored pastries.
 
+## Receipt
+
+Like a `Menu`, but keeps track of installed pastries per _project_, not just the ones that are downloaded and stored on the local system.
+
 ## Ingredient
 
 A file that is part of a pastry.
